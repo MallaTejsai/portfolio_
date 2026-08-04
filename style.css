@@ -106,7 +106,7 @@ span{
 
 .typing-text{
     display:flex;
-    flex-wrap:wrap;
+    white-space:nowrap;
     align-items:center;
     gap:.5rem;
     font-size:4rem;
@@ -115,9 +115,11 @@ span{
 
 #typing{
     color:#b74b4b;
+    min-width:18rem;
     border-right:2px solid #b74b4b;
-    padding-right:4px;
+    white-space:nowrap;
     animation:blink .7s infinite;
+    display:inline-block;
 }
 
 @keyframes blink{
