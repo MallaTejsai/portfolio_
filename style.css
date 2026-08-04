@@ -191,6 +191,7 @@ span {
   font-size: 32px;
   font-weight: 600;
   min-width: 280px;
+  display: inline;
 }
 
 .typing-text span {
