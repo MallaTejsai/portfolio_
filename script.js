@@ -1,8 +1,8 @@
 const words = [
-  "Software Engineer",
-  "Web Developer",
-  "Content Creator",
-  "App Designer"
+  "Programmer",
+  "Developer",
+  "Creator",
+  "Designer"
 ];
 
 let wordIndex = 0;
