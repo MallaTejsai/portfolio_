@@ -114,12 +114,9 @@ span{
 }
 
 #typing{
-    color:#b74b4b;
-    min-width:18rem;
-    border-right:2px solid #b74b4b;
-    white-space:nowrap;
-    animation:blink .7s infinite;
-    display:inline-block;
+  border-right:2px solid #b74b4b;
+  animation:blink 0.7s infinite;
+  padding-left: 10px;
 }
 
 @keyframes blink{
